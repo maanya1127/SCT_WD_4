@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do Web App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1>To-Do List</h1>
+            <p>Organize tasks, set schedules, and track completion</p>
+        </header>
+
+        <!-- List / Category Selector -->
+        <section class="list-bar">
+            <div class="list-tabs" id="listTabs"></div>
+            <div class="new-list-form">
+                <input type="text" id="newListInput" placeholder="New list (e.g., Study, Work)..." maxlength="24" />
+                <button type="button" id="addListBtn" class="btn secondary">+ List</button>
+            </div>
+        </section>
+
+        <!-- Add Task Form -->
+        <form id="taskForm" class="task-form">
+            <input type="text" id="taskTitleInput" placeholder="What needs to be done?" required />
+            <input type="date" id="taskDateInput" />
+            <input type="time" id="taskTimeInput" />
+            <button type="submit" class="btn primary">Add Task</button>
+        </form>
+
+        <!-- Filter Controls -->
+        <div class="filters">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="active">Active</button>
+            <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyState" class="empty-state">No tasks in this list yet.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
